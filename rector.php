@@ -24,7 +24,6 @@ return RectorConfig::configure()
     ->withSets([
         LevelSetList::UP_TO_PHP_82,
         SetList::CODE_QUALITY,
-        SetList::EARLY_RETURN,
         SetList::TYPE_DECLARATION,
         DoctrineSetList::DOCTRINE_CODE_QUALITY,
         DoctrineSetList::ANNOTATIONS_TO_ATTRIBUTES,
