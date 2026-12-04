@@ -9,7 +9,7 @@
         "symfony",
         "bundle"
     ],
-    "homepage": "https://www.netresearch.de/",
+    "homepage": "https://www.lufox.de/",
     "autoload": {
         "psr-4": {
             "Netresearch\\PipelineFactoryBundle\\": "src/"
@@ -17,10 +17,10 @@
     },
     "authors": [
         {
-            "name": "Netresearch DTT GmbH",
-            "email": "plugins@netresearch.de",
+            "name": "Lufox Digital GmbH",
+            "email": "plugins@lufox.de",
             "role": "Manufacturer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         }
     ],
     "require": {
