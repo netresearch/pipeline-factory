@@ -21,7 +21,7 @@ jobs:
     # version happened to fit, and the matrix would have kept claiming a
     # coverage it no longer had.
     symfony:
-        uses: netresearch/.github/.github/workflows/php-ci.yml@main
+        uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
         permissions:
             contents: read
         with:
@@ -46,7 +46,7 @@ jobs:
     # by PKSA-xmwy-rmx5-m7h4 (>=8.0.0,<8.1.0, fixed in 8.1.7), so Composer's
     # advisory blocking leaves an 8.0.* cell with no installable set.
     symfony-8:
-        uses: netresearch/.github/.github/workflows/php-ci.yml@main
+        uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
         permissions:
             contents: read
         with:
@@ -64,7 +64,7 @@ jobs:
     # producing the HTML/text report documented in the README.
     code-coverage:
         name: Code Coverage
-        uses: netresearch/.github/.github/workflows/php-ci.yml@main
+        uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
         permissions:
             contents: read
         with:
